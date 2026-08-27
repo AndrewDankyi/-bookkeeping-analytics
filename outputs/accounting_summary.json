@@ -1,0 +1,584 @@
+{
+  "apr": {
+    "cash": "$392,141",
+    "ar": "$120,397",
+    "ap": "$17,314",
+    "ni": "$36,981",
+    "recon": "3 of 4",
+    "cashD": "\u25b2 +$26,404 MTD",
+    "arD": "7 open invoices",
+    "apD": "3 bills due",
+    "niD": "\u25bc -16.4% vs prior mo.",
+    "reconD": "1 variance flagged",
+    "income": [
+      129300,
+      128396,
+      144946,
+      145564,
+      161012,
+      162716
+    ],
+    "expenses": [
+      99686,
+      97957,
+      113142,
+      113475,
+      116775,
+      125735
+    ],
+    "net": [
+      29614,
+      30439,
+      31804,
+      32089,
+      44237,
+      36981
+    ],
+    "months": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+    ],
+    "ar_aging": {
+      "Current (0\u201330)": 92796,
+      "31\u201360 days": 27600,
+      "61\u201390 days": 0,
+      "90+ days": 0
+    },
+    "ar_aging_pct": {
+      "Current (0\u201330)": 77,
+      "31\u201360 days": 23,
+      "61\u201390 days": 0,
+      "90+ days": 0
+    },
+    "ap_aging": {
+      "Current (0\u201330)": 17314,
+      "31\u201360 days": 0,
+      "61+ days": 0
+    },
+    "ap_aging_pct": {
+      "Current (0\u201330)": 100,
+      "31\u201360 days": 0,
+      "61+ days": 0
+    },
+    "expense_breakdown": {
+      "Payroll": {
+        "pct": 43,
+        "amount": 54651
+      },
+      "Vendor Payables": {
+        "pct": 21,
+        "amount": 26572
+      },
+      "Rent & Utilities": {
+        "pct": 15,
+        "amount": 18484
+      },
+      "Software": {
+        "pct": 11,
+        "amount": 13960
+      },
+      "Other": {
+        "pct": 10,
+        "amount": 12068
+      }
+    },
+    "cash_flow": {
+      "operating_inflow": 162716,
+      "operating_outflow": 125735,
+      "net_operating": 36981,
+      "capex": 10577,
+      "financing": 0,
+      "net_change": 26404
+    },
+    "banks": [
+      {
+        "account": "Operating Account \u00b7 Chase",
+        "bank_balance": 245293.84,
+        "gl_balance": 245293.84,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Payroll Account \u00b7 Wells Fargo",
+        "bank_balance": 41540.17,
+        "gl_balance": 41540.17,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Savings \u00b7 Bank of America",
+        "bank_balance": 103419.51,
+        "gl_balance": 103419.51,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Petty Cash \u00b7 Regions Bank",
+        "bank_balance": 1887.41,
+        "gl_balance": 2037.41,
+        "variance": -150.0,
+        "matched": false
+      }
+    ],
+    "top_invoices": [
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2113",
+        "amount": 25804.4,
+        "due_date": "Mar 31",
+        "age_days": 30,
+        "status": "Current"
+      },
+      {
+        "client": "Meridian Corp",
+        "invoice_id": "INV-2112",
+        "amount": 24613.52,
+        "due_date": "Apr 9",
+        "age_days": 21,
+        "status": "Current"
+      },
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2114",
+        "amount": 21507.83,
+        "due_date": "Mar 25",
+        "age_days": 36,
+        "status": "Overdue"
+      },
+      {
+        "client": "Harborline Inc",
+        "invoice_id": "INV-2111",
+        "amount": 19261.56,
+        "due_date": "Apr 16",
+        "age_days": 14,
+        "status": "Current"
+      },
+      {
+        "client": "Harborline Inc",
+        "invoice_id": "INV-2109",
+        "amount": 11675.78,
+        "due_date": "Apr 29",
+        "age_days": 1,
+        "status": "Current"
+      }
+    ],
+    "bills_due": [
+      {
+        "bill_id": "BILL-5409",
+        "vendor": "Utility Co",
+        "due_date": "May 3",
+        "amount": 4100.88,
+        "status": "Due Soon",
+        "days_to_due": 3
+      },
+      {
+        "bill_id": "BILL-5408",
+        "vendor": "Office Lease \u2014 Main",
+        "due_date": "May 10",
+        "amount": 8554.42,
+        "status": "Scheduled",
+        "days_to_due": 10
+      }
+    ]
+  },
+  "may": {
+    "cash": "$421,999",
+    "ar": "$161,252",
+    "ap": "$28,581",
+    "ni": "$40,936",
+    "recon": "3 of 4",
+    "cashD": "\u25b2 +$29,858 MTD",
+    "arD": "11 open invoices",
+    "apD": "8 bills due",
+    "niD": "\u25b2 +10.7% vs prior mo.",
+    "reconD": "1 variance flagged",
+    "income": [
+      128396,
+      144946,
+      145564,
+      161012,
+      162716,
+      170432
+    ],
+    "expenses": [
+      97957,
+      113142,
+      113475,
+      116775,
+      125735,
+      129496
+    ],
+    "net": [
+      30439,
+      31804,
+      32089,
+      44237,
+      36981,
+      40936
+    ],
+    "months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "ar_aging": {
+      "Current (0\u201330)": 40856,
+      "31\u201360 days": 66992,
+      "61\u201390 days": 53405,
+      "90+ days": 0
+    },
+    "ar_aging_pct": {
+      "Current (0\u201330)": 25,
+      "31\u201360 days": 42,
+      "61\u201390 days": 33,
+      "90+ days": 0
+    },
+    "ap_aging": {
+      "Current (0\u201330)": 23922,
+      "31\u201360 days": 4659,
+      "61+ days": 0
+    },
+    "ap_aging_pct": {
+      "Current (0\u201330)": 84,
+      "31\u201360 days": 16,
+      "61+ days": 0
+    },
+    "expense_breakdown": {
+      "Payroll": {
+        "pct": 46,
+        "amount": 59129
+      },
+      "Vendor Payables": {
+        "pct": 22,
+        "amount": 28243
+      },
+      "Rent & Utilities": {
+        "pct": 14,
+        "amount": 17971
+      },
+      "Software": {
+        "pct": 10,
+        "amount": 13510
+      },
+      "Other": {
+        "pct": 8,
+        "amount": 10644
+      }
+    },
+    "cash_flow": {
+      "operating_inflow": 170432,
+      "operating_outflow": 129496,
+      "net_operating": 40936,
+      "capex": 11078,
+      "financing": 0,
+      "net_change": 29858
+    },
+    "banks": [
+      {
+        "account": "Operating Account \u00b7 Chase",
+        "bank_balance": 263970.67,
+        "gl_balance": 263970.67,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Payroll Account \u00b7 Wells Fargo",
+        "bank_balance": 44703.07,
+        "gl_balance": 44703.07,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Savings \u00b7 Bank of America",
+        "bank_balance": 111293.94,
+        "gl_balance": 111293.94,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Petty Cash \u00b7 Regions Bank",
+        "bank_balance": 2031.11,
+        "gl_balance": 2181.11,
+        "variance": -150.0,
+        "matched": false
+      }
+    ],
+    "top_invoices": [
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2113",
+        "amount": 25804.4,
+        "due_date": "Mar 31",
+        "age_days": 61,
+        "status": "Late"
+      },
+      {
+        "client": "Meridian Corp",
+        "invoice_id": "INV-2112",
+        "amount": 24613.52,
+        "due_date": "Apr 9",
+        "age_days": 52,
+        "status": "Overdue"
+      },
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2114",
+        "amount": 21507.83,
+        "due_date": "Mar 25",
+        "age_days": 67,
+        "status": "Late"
+      },
+      {
+        "client": "Harborline Inc",
+        "invoice_id": "INV-2111",
+        "amount": 19261.56,
+        "due_date": "Apr 16",
+        "age_days": 45,
+        "status": "Overdue"
+      },
+      {
+        "client": "Atlas Holdings",
+        "invoice_id": "INV-2106",
+        "amount": 17431.59,
+        "due_date": "May 17",
+        "age_days": 14,
+        "status": "Current"
+      }
+    ],
+    "bills_due": [
+      {
+        "bill_id": "BILL-5405",
+        "vendor": "AWS Cloud Services",
+        "due_date": "May 28",
+        "amount": 2973.17,
+        "status": "Overdue",
+        "days_to_due": -3
+      },
+      {
+        "bill_id": "BILL-5404",
+        "vendor": "Insurance Group",
+        "due_date": "Jun 3",
+        "amount": 2437.02,
+        "status": "Due Soon",
+        "days_to_due": 3
+      },
+      {
+        "bill_id": "BILL-5403",
+        "vendor": "Utility Co",
+        "due_date": "Jun 8",
+        "amount": 1247.42,
+        "status": "Scheduled",
+        "days_to_due": 8
+      }
+    ]
+  },
+  "jun": {
+    "cash": "$455,010",
+    "ar": "$309,288",
+    "ap": "$76,665",
+    "ni": "$45,358",
+    "recon": "3 of 4",
+    "cashD": "\u25b2 +$33,011 MTD",
+    "arD": "38 open invoices",
+    "apD": "17 bills due",
+    "niD": "\u25b2 +10.8% vs prior mo.",
+    "reconD": "1 variance flagged",
+    "income": [
+      144946,
+      145564,
+      161012,
+      162716,
+      170432,
+      189955
+    ],
+    "expenses": [
+      113142,
+      113475,
+      116775,
+      125735,
+      129496,
+      144597
+    ],
+    "net": [
+      31804,
+      32089,
+      44237,
+      36981,
+      40936,
+      45358
+    ],
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "ar_aging": {
+      "Current (0\u201330)": 148036,
+      "31\u201360 days": 40856,
+      "61\u201390 days": 66992,
+      "90+ days": 53405
+    },
+    "ar_aging_pct": {
+      "Current (0\u201330)": 48,
+      "31\u201360 days": 13,
+      "61\u201390 days": 22,
+      "90+ days": 17
+    },
+    "ap_aging": {
+      "Current (0\u201330)": 51768,
+      "31\u201360 days": 20238,
+      "61+ days": 4659
+    },
+    "ap_aging_pct": {
+      "Current (0\u201330)": 68,
+      "31\u201360 days": 26,
+      "61+ days": 6
+    },
+    "expense_breakdown": {
+      "Payroll": {
+        "pct": 45,
+        "amount": 64911
+      },
+      "Vendor Payables": {
+        "pct": 21,
+        "amount": 30108
+      },
+      "Rent & Utilities": {
+        "pct": 15,
+        "amount": 20986
+      },
+      "Software": {
+        "pct": 10,
+        "amount": 15131
+      },
+      "Other": {
+        "pct": 9,
+        "amount": 13461
+      }
+    },
+    "cash_flow": {
+      "operating_inflow": 189955,
+      "operating_outflow": 144597,
+      "net_operating": 45358,
+      "capex": 12347,
+      "financing": 0,
+      "net_change": 33011
+    },
+    "banks": [
+      {
+        "account": "Operating Account \u00b7 Chase",
+        "bank_balance": 284620.0,
+        "gl_balance": 284620.0,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Payroll Account \u00b7 Wells Fargo",
+        "bank_balance": 48200.0,
+        "gl_balance": 48200.0,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Savings \u00b7 Bank of America",
+        "bank_balance": 120000.0,
+        "gl_balance": 120000.0,
+        "variance": 0.0,
+        "matched": true
+      },
+      {
+        "account": "Petty Cash \u00b7 Regions Bank",
+        "bank_balance": 2190.0,
+        "gl_balance": 2340.0,
+        "variance": -150.0,
+        "matched": false
+      }
+    ],
+    "top_invoices": [
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2113",
+        "amount": 25804.4,
+        "due_date": "Mar 31",
+        "age_days": 91,
+        "status": "Critical"
+      },
+      {
+        "client": "Meridian Corp",
+        "invoice_id": "INV-2112",
+        "amount": 24613.52,
+        "due_date": "Apr 9",
+        "age_days": 82,
+        "status": "Late"
+      },
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2114",
+        "amount": 21507.83,
+        "due_date": "Mar 25",
+        "age_days": 97,
+        "status": "Critical"
+      },
+      {
+        "client": "Crestwood LLC",
+        "invoice_id": "INV-2101",
+        "amount": 19923.41,
+        "due_date": "Jun 18",
+        "age_days": 12,
+        "status": "Current"
+      },
+      {
+        "client": "Harborline Inc",
+        "invoice_id": "INV-2111",
+        "amount": 19261.56,
+        "due_date": "Apr 16",
+        "age_days": 75,
+        "status": "Late"
+      }
+    ],
+    "bills_due": [
+      {
+        "bill_id": "BILL-5400",
+        "vendor": "Software Suite Inc",
+        "due_date": "Jun 27",
+        "amount": 7320.98,
+        "status": "Overdue",
+        "days_to_due": -3
+      },
+      {
+        "bill_id": "BILL-5411",
+        "vendor": "Office Lease \u2014 Main",
+        "due_date": "Jul 2",
+        "amount": 6996.92,
+        "status": "Due Soon",
+        "days_to_due": 2
+      },
+      {
+        "bill_id": "BILL-5412",
+        "vendor": "Salesforce License",
+        "due_date": "Jul 4",
+        "amount": 4129.9,
+        "status": "Scheduled",
+        "days_to_due": 4
+      },
+      {
+        "bill_id": "BILL-5414",
+        "vendor": "AWS Cloud Services",
+        "due_date": "Jul 4",
+        "amount": 3114.54,
+        "status": "Scheduled",
+        "days_to_due": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+bill_id,vendor,due_date,amount,status
+BILL-5400,Software Suite Inc,2026-06-27,7320.98,open
+BILL-5401,Utility Co,2026-06-22,5361.26,open
+BILL-5402,Office Lease — Main,2026-06-15,6987.7,open
+BILL-5403,Utility Co,2026-06-08,1247.42,open
+BILL-5404,Insurance Group,2026-06-03,2437.02,open
+BILL-5405,AWS Cloud Services,2026-05-28,2973.17,open
+BILL-5406,IT Support Vendor,2026-05-23,1606.41,open
+BILL-5407,Office Lease — Main,2026-05-16,3002.85,open
+BILL-5408,Office Lease — Main,2026-05-10,8554.42,open
+BILL-5409,Utility Co,2026-05-03,4100.88,open
+BILL-5410,Salesforce License,2026-04-26,4658.96,open
+BILL-5411,Office Lease — Main,2026-07-02,6996.92,open
+BILL-5412,Salesforce License,2026-07-04,4129.9,open
+BILL-5413,Software Suite Inc,2026-07-06,3891.44,open
+BILL-5414,AWS Cloud Services,2026-07-04,3114.54,open
+BILL-5415,Insurance Group,2026-07-05,5035.74,open
+BILL-5416,Salesforce License,2026-07-06,5244.95,open

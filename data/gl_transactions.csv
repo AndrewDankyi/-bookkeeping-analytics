@@ -1,0 +1,49 @@
+year,month,type,category,amount
+2025,11,income,Revenue,129300.03
+2025,11,expense,Payroll,44858.47
+2025,11,expense,Vendor Payables,21607.56
+2025,11,expense,Rent & Utilities,13222.04
+2025,11,expense,Software,10978.42
+2025,11,expense,Other,9019.11
+2025,12,income,Revenue,128396.4
+2025,12,expense,Payroll,44742.98
+2025,12,expense,Vendor Payables,21221.93
+2025,12,expense,Rent & Utilities,12623.45
+2025,12,expense,Software,10250.62
+2025,12,expense,Other,9118.09
+2026,1,income,Revenue,144945.66
+2026,1,expense,Payroll,49459.1
+2026,1,expense,Vendor Payables,25134.64
+2026,1,expense,Rent & Utilities,16465.33
+2026,1,expense,Software,11697.25
+2026,1,expense,Other,10385.41
+2026,2,income,Revenue,145564.26
+2026,2,expense,Payroll,47164.03
+2026,2,expense,Vendor Payables,26076.27
+2026,2,expense,Rent & Utilities,17086.73
+2026,2,expense,Software,12121.78
+2026,2,expense,Other,11026.4
+2026,3,income,Revenue,161012.46
+2026,3,expense,Payroll,53529.06
+2026,3,expense,Vendor Payables,23837.13
+2026,3,expense,Rent & Utilities,16493.56
+2026,3,expense,Software,12821.01
+2026,3,expense,Other,10094.15
+2026,4,income,Revenue,162715.77
+2026,4,expense,Payroll,54651.23
+2026,4,expense,Vendor Payables,26571.52
+2026,4,expense,Rent & Utilities,18484.17
+2026,4,expense,Software,13960.3
+2026,4,expense,Other,12067.74
+2026,5,income,Revenue,170432.09
+2026,5,expense,Payroll,59128.58
+2026,5,expense,Vendor Payables,28242.62
+2026,5,expense,Rent & Utilities,17970.62
+2026,5,expense,Software,13509.99
+2026,5,expense,Other,10644.33
+2026,6,income,Revenue,189955.26
+2026,6,expense,Payroll,64910.71
+2026,6,expense,Vendor Payables,30107.69
+2026,6,expense,Rent & Utilities,20985.67
+2026,6,expense,Software,15131.46
+2026,6,expense,Other,13461.43
